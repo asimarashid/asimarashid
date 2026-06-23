@@ -1,20 +1,11 @@
 
-### 👑 Security Advisors & MVP(XDR & SIEM) Program + WWWL @ Microsoft
-
 ```yaml
-Name: Shahzal Rehman 
-Title: World Wide Learning Communities @ Microsoft + Microsoft Thread Protection Advisors Program (XDR & SIEM)  
-Focus: Kubernets,DevsecOp,Threat Intelligence,JupiterBook 
-Currently: Microsoft XDR ANd Entra Security Advisors Program
-```
-<p align="left"> <img alt="Download Folio" style="max-height: 20px;" src="./img/Download Folio/Download Folio.png"> </p>
-<h1 align="center">
-  Bio
-</h1>
-  
+Name: Asima Rashid
+Title: ICS Student  
 
-👋 Myself Shahzal Rehman — a young technologist on a mission to become a 𝐅𝐮𝐭𝐮𝐫𝐞 Chief Information Security Officer  (𝐂𝐈𝐒𝐎𝐬) @ 𝐌𝐲 𝐃𝐫𝐞𝐚𝐦 𝐂𝐨𝐦𝐩𝐚𝐧𝐲, and someone about shaping my own era.
-Today, I’m building things, mentoring learners, and working with global tech communities.
+```
+
+👋 Today, I’m building things, mentoring learners, and working with global tech communities.
 But the journey didn’t start there.
 I did what most curious builders do.
   
@@ -30,16 +21,6 @@ Late nights exploring security labs, experimenting with cloud platforms, and und
 "𝐢𝐦𝐩𝐚𝐜𝐭 𝐢𝐬 𝐛𝐨𝐫𝐧 𝐟𝐫𝐨𝐦 𝐬𝐭𝐫𝐮𝐠𝐠𝐥𝐞."
 That realization changed everything.
 <!--- Education --->  
-  
-<h1 align="center">
-    Education 
-    </h2>
-
-  `Bachelor` in `Cyber Security (CB)` - Superior University
-
-[![LinkedIn](https://img.shields.io/badge/🔗%20LinkedIn-shahzal-blue?logo=linkedin&style=for-the-badge)](https://linkedin.com/in/shahzal)
-[![Facebook](https://img.shields.io/badge/📘%20Facebook-officialsshahzal-blue?style=for-the-badge&logo=facebook)](https://fb.com/officialsshahzal)
-
 
 </p>
 
@@ -51,33 +32,24 @@ That realization changed everything.
 
 ---
 ### 🧰 Toolbox
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,nodejs,mongodb,python,azure,github,figma,vscode,linux" />
-</p>
-
 ---
 
 
 ### 📣 Let's Connect!
 📩 And if you’re reading this — I’m here for you.
 → 𝐃𝐌 me for collaborations or mentorship
-→ Follow for cybersecurity, cloud, and certification insights
-Because honestly,
 you 𝐝𝐨𝐧’𝐭 have to 𝐥𝐞𝐚𝐫𝐧 everything the 𝐡𝐚𝐫𝐝 𝐰𝐚𝐲.
 
 <p align="center"> 
   <!-- <a href=""><img src="https://img.icons8.com/bubbles/50/000000/web.png" alt="Website"/></a> -->
-	<a href="mailto:shahzalrehman0302@gmail.com"><img src="https://img.icons8.com/bubbles/50/000000/gmail.png" title='Gmail' alt="Gmail"/></a>
-	<a href="https://github.com/shahzal-rehman"><img src="https://img.icons8.com/bubbles/50/000000/github.png" title='GitHub' alt="GitHub"/></a>
-	<a href="https://www.linkedin.com/in/shahzal"><img src="https://img.icons8.com/bubbles/50/000000/linkedin.png" title='LinkedIn' alt="LinkedIn"/></a>
-	<!--<a href="https://youtube.com/@shahzalrehman"><img src="https://img.icons8.com/bubbles/50/000000/youtube.png" alt="Youtube"/></a> -->
+	<a href="mailto:asimarashid@gmail.com"><img src="https://img.icons8.com/bubbles/50/000000/gmail.png" title='Gmail' alt="Gmail"/></a>
+	<a href="https://github.com/asimarashid"><img src="https://img.icons8.com/bubbles/50/000000/github.png" title='GitHub' alt="GitHub"/></a>
 </p>
 
 ---
 
 <div align="center">
   
-**Made with ❤️ by Shahzal-Rehman | Powered by ⚙️ Futuristic Vision**
+**Made with ❤️ by Asima Rashid | Powered by ⚙️ Futuristic Vision**
 
 </div>
